@@ -1,0 +1,32 @@
+#include <iostream>
+
+using namespace std;
+
+void bubbleSort(int *arr, int n)
+{
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j < n - i - 1; j++)
+        {
+            // change the symble from grether then (>) to less then (<) for decending order sorting
+            if (arr[j] > arr[j + 1])
+            {
+                swap(arr[j], arr[j + 1]);
+            }
+        }
+    }
+    // print sorted array
+    for (int x = 0; x < n; x++)
+    {
+        cout << arr[x] << " ";
+    }
+}
+
+int main()
+{
+
+    int arr[] = {5, 4, 1, 3, 2};
+    bubbleSort(arr, 5);
+
+    return 0;
+}
